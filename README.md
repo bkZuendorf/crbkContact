@@ -1,4 +1,4 @@
-# Stay in contact
+# Connected?!
 
 This simple tinkering project offers basic insights into the fundamentals of electrical engineering, the design of printed circuit boards and the creation of 3D CAD models.
 
