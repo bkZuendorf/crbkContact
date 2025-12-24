@@ -4,6 +4,7 @@ This simple tinkering project offers basic insights into the fundamentals of ele
 
 The circuit that has been constructed can be used to check for a continuous electrical connection. Since only very low currents are required, a connection with high resistance (e.g. via a group of people) is sufficient to close the circuit.
 This allows the continuity of circuits to be checked in a playful manner.  
+The entire project was implemented in Fusion 360 and is freely available.
 
 ## The PCB
 The main component of the circuit is a Darlington transistor to achieve high current amplification.
